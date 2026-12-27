@@ -1,9 +1,9 @@
 ---
-name: art-of-storytelling-by-khan
+name: pixar-style-storytelling
 description: "Build, fix or critique a story using Khan Academy and Pixar's Art of Storytelling course: idea, character, structure, visuals, shots, pitch, feedback. Use for any story, script or episode."
 ---
 
-# Art of Storytelling (Khan Academy and Pixar)
+# Pixar-style storytelling
 
 A working method taken from the six lessons of the Pixar in a Box storytelling course, written in our own words. Course: https://www.khanacademy.org/computing/pixar/storytelling
 

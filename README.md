@@ -1,4 +1,4 @@
-# art-of-storytelling-by-khan
+# pixar-style-storytelling
 
 A Claude skill for building, fixing and critiquing stories. It turns the lessons of the Khan Academy and Pixar storytelling course into steps: idea, character, structure, pictures, shots, pitching and feedback.
 
@@ -6,7 +6,7 @@ A Claude skill for building, fixing and critiquing stories. It turns the lessons
 
 ## Use it
 
-Put this folder in `~/.claude/skills/art-of-storytelling-by-khan/` for Claude Code, then ask for help with a story, script or episode.
+Put this folder in `~/.claude/skills/pixar-style-storytelling/` for Claude Code, then ask for help with a story, script or episode.
 
 ## Source
 
